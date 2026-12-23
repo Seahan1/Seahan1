@@ -9,6 +9,6 @@
 
 
 
-<img src="https://raw.githubusercontent.com/Seahan1/Seahan1/176843cbc655c4d34444e6aab648af1811a46414/github-metrics.svg" width="300" alt="Animated GitHub statistics">
+<img src="https://raw.githubusercontent.com/Seahan1/Seahan1/468daed7c326e6983c5c01a9445ebf5b7c2ce17e/github-metrics.svg" width="300" alt="Animated GitHub statistics">
 
 
